@@ -5,7 +5,7 @@
 ## Put the mouse down. YouTube is listening.
 
 Say "captions on" and they turn on. Say "timer 30 minutes" and the video stops in half an hour.
-A small, free Chrome extension that changes YouTube's settings while your hands are busy, or while you are lying on the couch.
+A small, free Chrome extension for hands-free YouTube voice control: captions and subtitles, video quality, playback speed and sleep timer, by voice command, while your hands are busy or while you are lying on the couch.
 
 | Say | What happens |
 |---|---|
