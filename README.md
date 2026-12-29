@@ -7,7 +7,7 @@
 Say "captions on" and they turn on. Say "timer 30 minutes" and the video stops in half an hour.
 A small, free Chrome extension for hands-free YouTube voice control: captions and subtitles, video quality, playback speed and sleep timer, by voice command, while your hands are busy or while you are lying on the couch.
 
-| Say | What happens |
+| Say (voice command) | What happens |
 |---|---|
 | **captions on** / **captions off** | Captions turn on or off |
 | **captions in English** / **Korean subtitles** | Caption language (auto-translated if missing) |
