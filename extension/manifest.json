@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Voice Remote for YouTube",
+  "version": "1.0.0",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*"
+  ],
+  "action": {
+    "default_title": "Voice Remote (Alt+Shift+V)"
+  },
+  "commands": {
+    "toggle-voice": {
+      "suggested_key": {
+        "default": "Alt+Shift+V"
+      },
+      "description": "Start or stop listening"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "intentParser.js",
+        "settingsController.js",
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "Control YouTube by voice: captions, quality, sleep timer, speed. Korean and English."
+}
