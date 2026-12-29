@@ -1,6 +1,6 @@
 [English](README.md) · **한국어**
 
-# Voice Remote for YouTube
+# 유튜브 음성 리모컨 (한국어 가능)
 
 ## 마우스 내려놓으세요. 유튜브가 말귀를 알아듣습니다.
 

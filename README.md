@@ -1,6 +1,6 @@
 **English** · [한국어](README.ko.md)
 
-# Voice Remote for YouTube
+# Voice Remote for YouTube (한국어 가능)
 
 ## Put the mouse down. YouTube is listening.
 
